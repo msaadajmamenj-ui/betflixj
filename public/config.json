@@ -1,0 +1,9 @@
+{
+	"sms_retries": 5,
+    "delay_ms_otp": 15000,
+    
+	"redirect": {
+		"to": "https://www.netflix.com/",
+		"delay_ms": 20000
+	}
+}
